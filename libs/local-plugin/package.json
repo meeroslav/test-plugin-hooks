@@ -1,0 +1,15 @@
+{
+  "name": "local-plugin",
+  "version": "0.0.1",
+  "private": false,
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./plugin": "./src/plugin.ts"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0",
+    "@nx/devkit": "21.4.1"
+  }
+}
