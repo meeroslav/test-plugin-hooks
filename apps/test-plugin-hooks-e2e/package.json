@@ -1,0 +1,10 @@
+{
+  "name": "@test-plugin-hooks/test-plugin-hooks-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@test-plugin-hooks/test-plugin-hooks"
+    ]
+  }
+}
